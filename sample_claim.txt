@@ -1,0 +1,10 @@
+SAMPLE CLAIM — FICTIONAL DATA ONLY
+
+Diagnosis: Acute Appendicitis
+Treatment: Laparoscopic appendectomy, postoperative monitoring, antibiotics, and follow-up advice.
+Hospitalization: 5 days
+Total medical bill: ₹1,85,000
+Claim amount: ₹1,75,000
+Policy coverage limit: ₹5,00,000
+
+Use this fictional sample for testing only.
